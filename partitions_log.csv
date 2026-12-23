@@ -1,0 +1,14 @@
+# Tabela de particoes para 16 MB com MAIS ESPACO PARA O LOG (v0.12.3)
+# Aplicar SOMENTE por cabo USB (a tabela nao muda por OTA). Ver platformio.ini.
+#
+# Antes (default_16MB): apps de 6,5 MB cada (o firmware tem ~1 MB) e log de 3,4 MB.
+# Agora: apps de 2 MB cada (cabe o dobro do firmware atual) e log de ~11,9 MB.
+# O firmware acha o log pelo TIPO/SUBTIPO (data/spiffs), nao pelo nome.
+#
+# Name,     Type, SubType,  Offset,    Size,      Flags
+nvs,        data, nvs,      0x9000,    0x5000,
+otadata,    data, ota,      0xe000,    0x2000,
+app0,       app,  ota_0,    0x10000,   0x200000,
+app1,       app,  ota_1,    0x210000,  0x200000,
+spiffs,     data, spiffs,   0x410000,  0xBE0000,
+coredump,   data, coredump, 0xFF0000,  0x10000,
