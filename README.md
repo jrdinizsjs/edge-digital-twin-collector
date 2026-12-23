@@ -18,7 +18,7 @@ ESP32-S3 N16R8, transceptor RS-485, RTC e, opcionalmente, ADS1115 com célula de
 1. Instale o [PlatformIO](https://platformio.org/).
 2. Copie `src/mqtt_credentials.example.h` para `src/mqtt_credentials.h` e preencha.
 3. Ajuste o broker em `src/mqtt_config.h`.
-4. Em `src/remote_actions.h`, use `DEBUG_SIM_MODE 0` para coletar apenas dados reais.
+4. Para testar sem inversor, use `DEBUG_SIM_MODE 1` em `src/remote_actions.h` (o padrão `0` coleta apenas dados reais).
 5. Execute `pio run -t upload`.
 
 Redes Wi-Fi, token do OTA e senhas são configurados pelo console serial (digite `help`) ou pelo arquivo local acima. Nunca envie credenciais ao Git, e não publique o `firmware.bin` compilado com elas.

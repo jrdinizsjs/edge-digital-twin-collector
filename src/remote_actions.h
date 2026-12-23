@@ -60,7 +60,7 @@
 // publique de novo. No modo 1, qualquer falha de leitura do inversor durante
 // o dia tambem injetaria pontos simulados (marcados com status = 99).
 // =============================================================================
-#define DEBUG_SIM_MODE 1
+#define DEBUG_SIM_MODE 0
 
 // Executa as acoes pendentes. Chamar no setup(), depois de logInit().
 void applyRemoteActions();
